@@ -1,0 +1,11 @@
+[Addon]
+Name=Rime Auto Chinese
+Name[zh_CN]=切入中州韵时自动恢复中文
+Category=Module
+Version=1.0.0
+Library=@CMAKE_INSTALL_FULL_LIBDIR@/fcitx5/autochinese/libautochinese
+Type=SharedLibrary
+OnDemand=False
+[Addon/Dependencies]
+0=core:5.1.0
+1=dbus
